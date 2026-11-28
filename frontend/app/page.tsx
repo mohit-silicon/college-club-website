@@ -124,8 +124,8 @@ export default function HomePage() {
   // Core Members (8 Technical Leads & Coordinators)
   const coreMembers = [
     {
-      name: "Aman Verma",
-      role: "Embedded Firmware Lead",
+      name: "Mohit kumar",
+      role: "Degin Head",
       branch: "ECE '28",
       initials: "AV",
       image: null
