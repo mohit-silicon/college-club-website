@@ -124,11 +124,11 @@ export default function HomePage() {
   // Core Members (8 Technical Leads & Coordinators)
   const coreMembers = [
     {
-      name: "Mohit kumar",
-      role: "Degin Head",
+      name: "Mohit Kumar",
+      role: "Design Head",
       branch: "ECE '28",
       initials: "MK",
-      image: "\mohit.jpeg"
+      image: "/mohit.jpg"
     },
     {
       name: "Sneha Kumari",
