@@ -127,8 +127,8 @@ export default function HomePage() {
       name: "Mohit kumar",
       role: "Degin Head",
       branch: "ECE '28",
-      initials: "AV",
-      image: null
+      initials: "MK",
+      image: "\mohit.jpeg"
     },
     {
       name: "Sneha Kumari",
